@@ -1,4 +1,7 @@
-## Hi there 👋
+
+<p align="center">
+  <img src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExbTI2d2UyYTd1OThkdTMwdGN6c2k2djk2ajhvcXd6cXdoZ3lwYnl2NCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/NytMLKyiaIh6VH9SPm/giphy.gif" width="300px" />
+</p>
 
 <!--
 **mleralec/mleralec** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
